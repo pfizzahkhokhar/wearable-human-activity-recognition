@@ -1,0 +1,28 @@
+{
+  "input_shape": [
+    50,
+    6
+  ],
+  "phase_order": [
+    "toe_off",
+    "knee_lift",
+    "ground_contact",
+    "pre_contact"
+  ],
+  "output_order": [
+    "thigh_below_reference",
+    "thigh_above_reference",
+    "knee_below_reference",
+    "knee_above_reference"
+  ],
+  "trained_phases": [
+    "toe_off",
+    "knee_lift",
+    "ground_contact",
+    "pre_contact"
+  ],
+  "phase_event_accuracy": "NOT VALIDATED",
+  "reference_scope": "GRF-anchored jogging training participants only",
+  "model_scope": "surrogate phase-specific reference-deviation classification",
+  "runtime_inference": "requires calibrated thigh/shank angles and correctly matched phases"
+}

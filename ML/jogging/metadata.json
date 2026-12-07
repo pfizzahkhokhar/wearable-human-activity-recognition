@@ -1,0 +1,28 @@
+{
+  "input_shape": [
+    50,
+    6
+  ],
+  "feature_names": [
+    "thigh_angle_deg",
+    "thigh_angular_velocity_deg_s",
+    "shank_angle_deg",
+    "shank_angular_velocity_deg_s",
+    "knee_angle_deg",
+    "knee_angular_velocity_deg_s"
+  ],
+  "phase_order": [
+    "toe_off",
+    "knee_lift",
+    "ground_contact",
+    "pre_contact"
+  ],
+  "trained_phase": "ground_contact",
+  "output_names": [
+    "thigh_below_reference",
+    "thigh_above_reference",
+    "knee_below_reference",
+    "knee_above_reference"
+  ],
+  "warning": "Reference-deviation proof of concept. Not calibrated on Arduino IMU signals."
+}

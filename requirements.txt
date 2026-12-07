@@ -1,0 +1,6 @@
+bleak>=0.20
+numpy>=1.26
+scipy>=1.11
+tensorflow>=2.20
+keras>=3.13.2
+psycopg[binary]>=3.2

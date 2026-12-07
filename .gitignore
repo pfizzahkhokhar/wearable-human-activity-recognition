@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+__pycache__/
+*.py[cod]
+.venv/
+iab330-venv/
+.env
+.env.*
+!.env.example
+arduino/data/
+frontend/live_data.json
+frontend/live_data.tmp

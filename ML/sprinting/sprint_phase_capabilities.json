@@ -1,0 +1,24 @@
+{
+  "activity": "sprinting",
+  "trained_phases": [
+    "ground_contact"
+  ],
+  "reference_phases": [
+    "ground_contact"
+  ],
+  "reference_feature_names": [
+    "hip_angle_deg",
+    "hip_angular_velocity_deg_s",
+    "knee_angle_deg",
+    "knee_angular_velocity_deg_s"
+  ],
+  "can_match_thigh_shank_gyro_events": false,
+  "unsupported_phases": [
+    "toe_off",
+    "knee_lift",
+    "pre_contact"
+  ],
+  "reason": "Aeles input contains time-normalised motion-capture STANCE ONLY; no full-stride thigh/shank IMU gyro trajectories or swing-event annotations.",
+  "safe_action": "Do not make arbitrary 50-sample phase assignments or sprint feedback.",
+  "requires": "Full-stride, gait-event-annotated thigh/shank IMU reference data and separately validated IMU-derived hip/knee kinematics."
+}

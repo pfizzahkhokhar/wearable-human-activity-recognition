@@ -1,0 +1,44 @@
+{
+  "dataset": "Zandbergen et al. public marathon data",
+  "purpose": "Reference-deviation imitation, not validated coaching",
+  "subjects_train": [
+    "Sub3",
+    "Sub4",
+    "Sub5",
+    "Sub6"
+  ],
+  "subjects_validation": [
+    "Sub3"
+  ],
+  "subjects_test": [
+    "Sub1"
+  ],
+  "excluded_subjects": [
+    "Sub2"
+  ],
+  "feature_names": [
+    "knee_angle_deg",
+    "knee_angular_velocity_deg_s",
+    "tibia_axial_acc",
+    "foot_acc_magnitude"
+  ],
+  "target_names": [
+    "increase_knee_flexion",
+    "increase_knee_extension"
+  ],
+  "sampling_hz_original": 240.0,
+  "cycle_samples": 100,
+  "cycle_definition": "candidate right-foot IC to next IC; not stance-only",
+  "fixed_prediction_threshold": 0.5,
+  "minimum_speed_recorded_units": 8.0,
+  "speed_units_verified": false,
+  "reference_label_quantiles": [
+    0.2,
+    0.8
+  ],
+  "score_thresholds": [
+    -0.7684536576271057,
+    0.6996053457260132
+  ],
+  "independent_test_subject_count": 1
+}

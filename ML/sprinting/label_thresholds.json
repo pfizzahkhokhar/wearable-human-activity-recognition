@@ -1,0 +1,26 @@
+{
+  "hip_low": -0.7997771271115088,
+  "hip_high": 0.8440923025848288,
+  "knee_low": -0.7807141467353925,
+  "knee_high": 0.8880403031978455,
+  "low_quantile": 0.2,
+  "high_quantile": 0.8,
+  "correction_names": [
+    "increase_hip_flexion",
+    "increase_hip_extension",
+    "increase_knee_flexion",
+    "increase_knee_extension"
+  ],
+  "feature_columns": [
+    "hip_angle_deg",
+    "hip_angular_velocity_deg_s",
+    "knee_angle_deg",
+    "knee_angular_velocity_deg_s"
+  ],
+  "phase_order": [
+    "toe_off",
+    "knee_lift",
+    "ground_contact",
+    "pre_contact"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "task": "running_activity_only",
+  "sampling_hz": 80,
+  "window_samples": 160,
+  "window_stride_samples": 80,
+  "channel_order": [
+    "thigh_ax_mps2",
+    "thigh_ay_mps2",
+    "thigh_az_mps2",
+    "thigh_gx_dps",
+    "thigh_gy_dps",
+    "thigh_gz_dps",
+    "shank_ax_mps2",
+    "shank_ay_mps2",
+    "shank_az_mps2",
+    "shank_gx_dps",
+    "shank_gy_dps",
+    "shank_gz_dps"
+  ],
+  "class_order": [
+    "recreational_jogging",
+    "endurance_running",
+    "sprinting"
+  ],
+  "gait_event_detection": "separate downstream template-matching stage",
+  "latency_note": "2-second window; actual live latency not yet measured",
+  "sensor_pair_timing": "relative timestamps alone do not prove synchronization"
+}
