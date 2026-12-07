@@ -24,12 +24,6 @@ flowchart TD
 
 The configured classifier uses 12 sensor channels, 80 Hz sampling, a 160-sample window and an 80-sample hop. The backend includes a fourth-order 15 Hz low-pass Butterworth filter and a 16-byte BLE packet decoder. The JSON writer and browser poll run at configured intervals of 200 ms and 500 ms respectively; these are not measured end-to-end latency.
 
-## My contribution
-
-Pfizzah Khokhar: frontend dashboard development and integration with the team's backend data interface, including visualisation of activity classification, model scores, thigh and shin IMU readings and technique feedback. I also contributed to discussions about the edge processing pipeline and system integration.
-
-The BLE receiver, models, database logger and other backend components are collective group work, not claimed as my individual implementation.
-
 ## Repository layout
 
 | Path | Purpose |
@@ -70,4 +64,4 @@ Database logging is disabled unless `IAB330_DATABASE_URL` is set in the environm
 
 The original model metadata identifies limitations in technique validation and sensor synchronisation. This is an educational prototype, not a validated medical or coaching tool. No live accuracy, reliability or latency claims are made here.
 
-Developed collectively by the IAB330 project group at QUT. The public portfolio packaging removes the original hard-coded database connection and adds the synthetic demo and documentation. Model metadata includes references to external datasets, including Zandbergen et al. marathon data. Publication of model artifacts and data-derived reference files is subject to the relevant dataset permissions and university requirements; no new licence is granted by this README.
+The public portfolio packaging removes the original hard-coded database connection and adds the synthetic demo and documentation. Model metadata includes references to external datasets, including Zandbergen et al. marathon data. Publication of model artifacts and data-derived reference files is subject to the relevant dataset permissions and university requirements; no new licence is granted by this README.
