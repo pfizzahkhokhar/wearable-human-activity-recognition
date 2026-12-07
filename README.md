@@ -1,8 +1,6 @@
 # Wearable Human Activity Recognition
 
-IAB330 Applied IoT Project | Queensland University of Technology | 2026
-
-A group engineering project exploring running activity recognition and technique feedback using two wearable inertial sensors, a Raspberry Pi edge gateway, machine learning and a browser dashboard.
+An engineering project exploring running activity recognition and technique feedback using two wearable inertial sensors, a Raspberry Pi edge gateway, machine learning and a browser dashboard.
 
 ## Dashboard preview
 
